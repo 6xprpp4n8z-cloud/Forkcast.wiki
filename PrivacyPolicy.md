@@ -1,140 +1,139 @@
-Privacy Policy for Forkcast
+Privacy Policy for Feastmode
 
-Effective date: 3/15/2026
+Effective Date: March 15, 2026
 Developer: John Steinmetz
-Support contact: jsteinmetz096@gmail.com
+Contact: jsteinmetz096@gmail.com
 
-This Privacy Policy explains how Forkcast (the “App”) handles information.
+Feastmode (“the App”) respects your privacy. This Privacy Policy explains what information the App uses, how that information is handled, and the limited third-party services used to provide App functionality.
 
 Summary
+	•	Feastmode does not operate developer-controlled servers for storing your preferences, filters, restaurant history, or location data.
+	•	Feastmode uses your device location to help show nearby places.
+	•	Feastmode uses the Google Places API to provide place search results, reviews, ratings, and location details.
+	•	Feastmode uses RevenueCat to manage in-app purchases, subscriptions, and entitlements.
+	•	For subscription functionality, the App provides RevenueCat only an anonymous device-level or app-specific identifier.
+	•	App data is otherwise stored locally on your device and, if enabled by you, in your personal iCloud account.
+	•	Feastmode does not sell personal information.
+	•	Feastmode does not use personal information for third-party advertising.
 
-• We do not operate our own servers to store your restaurant preference, filter, or location data.
-• Forkcast uses your device location to help find places to eat nearby based on your selected preferences and filters.
-• We do not sell your personal information.
-• We do not use your data for third-party advertising.
-• Restaurant selection history may be stored in iCloud if you enable iCloud backup or syncing. You can disable iCloud at any time in your device settings.
-• The App uses RevenueCat to manage in-app purchases and subscriptions. In connection with subscription functionality, RevenueCat may process limited subscription, transaction, device, and technical information on our behalf.
-• We do not intentionally send RevenueCat directly identifying information such as your name or email address. The identifying information used for subscription functionality is limited to an anonymous device or app-specific identifier.
+Information Used by the App
 
-Information used by the App
+Feastmode helps you discover restaurants and similar places based on information you choose to use within the App, including:
+	•	location
+	•	cuisine preferences
+	•	dietary preferences
+	•	price range
+	•	selected filters
+	•	restaurant or place history within the App
 
-Forkcast helps you discover nearby places to eat based on criteria you choose, such as:
+This information is used only to provide the App’s features.
 
-• location
-• cuisine preferences
-• dietary preferences
-• price range
-• selected filters
-• restaurant selection history
+Location Information
 
-This information is used only to provide the features of the App and remains under your control.
+Feastmode may access your device location in order to show nearby places and improve location-based results.
 
-Location information
+Location data is used only for the App’s core functionality. Feastmode does not store location data on developer-controlled servers.
 
-Forkcast uses your device location to show nearby places to eat and improve location-based recommendations.
+You may control or revoke location access at any time through your device settings.
 
-Your location is used only while providing the App’s core functionality. We do not store location data on developer-controlled servers.
+Google Places API
 
-You can control location access at any time through your device settings.
+Feastmode uses the Google Places API to retrieve and display place-related information, which may include:
+	•	place names
+	•	addresses
+	•	coordinates
+	•	ratings
+	•	reviews
+	•	other business and location details
 
-Storage and syncing (Local device storage and iCloud)
+When you use place search or view place details in the App, relevant request data such as your search input, selected place, or approximate location may be transmitted to Google to return results.
 
-Local device storage
+This processing is performed by Google under Google’s own terms and privacy practices. Feastmode does not control Google’s handling of information processed by its services.
 
-If iCloud is not enabled or available, your data, including app history and preferences, is stored locally on your device using Apple’s iOS storage systems.
+Feastmode does not maintain developer-controlled server storage for this place data. Data shown in the App is retrieved as needed and may also be stored locally on your device or in iCloud if you have enabled iCloud.
+
+Local Storage and iCloud
+
+Local Device Storage
+
+If iCloud is not enabled or available, App data such as preferences, filters, and history is stored locally on your device using Apple-provided storage systems.
 
 iCloud
 
-If you enable iCloud for Forkcast, the App may use Apple iCloud to back up and sync your restaurant history across your Apple devices.
+If you enable iCloud for Feastmode, the App may use Apple iCloud to back up and sync your App data across your Apple devices.
 
-Apple manages the infrastructure that stores this information. Apple’s handling of iCloud data is governed by its own privacy policies and terms.
+Apple manages the infrastructure used for iCloud storage and syncing. Apple’s handling of iCloud data is governed by Apple’s own terms and privacy policy.
 
-Forkcast does not transmit or store your history, location data, or preferences on developer-controlled servers.
+Feastmode does not store this data on developer-controlled servers.
 
-You can disable iCloud backup or syncing at any time through your Apple device settings.
+You can disable iCloud backup or syncing at any time in your Apple device settings.
 
-Subscription services and RevenueCat
+In-App Purchases and Subscriptions
 
-Forkcast uses RevenueCat to support in-app purchases, subscriptions, and entitlement management.
+Feastmode uses RevenueCat to support in-app purchases, subscriptions, and entitlement management.
 
-When you use subscription features, RevenueCat may process certain information necessary to provide those services, such as:
+To enable subscription functionality, the App provides RevenueCat with an anonymous device identifier or app-specific identifier. Feastmode does not intentionally provide RevenueCat with directly identifying personal information such as your name, email address, or phone number for subscription management.
 
-• subscription and purchase history
-• transaction and entitlement status
-• an app-specific user identifier, including an anonymous or generated App User ID
-• device or technical information related to subscription operations, such as IP address, device identifiers, locale, or similar service-related data, depending on platform and configuration
+RevenueCat processes this limited information to help determine purchase status, subscription status, and access to paid features.
 
-We use RevenueCat only to provide subscription-related functionality, not for third-party advertising.
+Please note that Apple may independently process transaction and account-related information in connection with App Store purchases under Apple’s own terms and privacy practices.
 
-We do not intentionally send RevenueCat directly identifying information such as your name, email address, or phone number unless this policy is updated in the future.
+Data We Collect
 
-Data we collect
+Data Not Stored by the Developer
 
-Data used in the App
+Feastmode does not collect or store your preferences, filters, restaurant history, or location data on developer-controlled servers.
 
-We do not collect or store your preference selections, filter choices, restaurant history, or location information on developer-controlled servers.
+That data remains on your device or in your personal iCloud account if iCloud is enabled.
 
-That information remains on your device or in your personal iCloud account if iCloud backup or syncing is enabled.
+Subscription-Related Data
 
-Subscription-related data
+For subscription functionality, RevenueCat processes the anonymous identifier described above and related subscription status information needed for entitlements and purchase validation.
 
-Because the App uses RevenueCat for subscriptions, certain subscription-related and technical data may be collected or processed through RevenueCat in order for purchases and subscription status to work properly.
+Support Communications
 
-This may include purchase history, entitlement status, and anonymous identifiers related to app functionality.
+If you contact us for support, we will receive the information you choose to provide, such as your email address and the contents of your message.
 
-Data we do not use for advertising
+That information is used only to respond to your inquiry and provide support.
 
-Forkcast does not use your location, restaurant history, preferences, or RevenueCat subscription data for third-party behavioral advertising.
+Sharing of Information
 
-Forkcast does not include third-party advertising SDKs.
+Feastmode does not sell your personal information.
 
-Support communications
+Feastmode does not share your location data, preferences, filters, or App history with third parties for advertising purposes.
 
-If you contact us for support, such as by email, we will receive the information you choose to include in your message. This may include your email address and any details you provide.
+The App uses the following third-party services for core functionality:
+	•	Google Places API for place search results, reviews, ratings, and location details
+	•	Apple iCloud if enabled by you, for backup and sync of App data
+	•	RevenueCat for subscription and entitlement management
 
-This information is used only to respond to your request and provide support.
+These third parties process information according to their own policies, terms, and legal obligations.
 
-Sharing with third parties
+Data Retention and Deletion
 
-We do not sell the data used in Forkcast.
+Your App data remains stored until you delete it.
 
-We do not share your location data, restaurant preferences, filters, or history with third parties for advertising purposes.
+You may remove stored App data by deleting App content where supported or by deleting the App from your device. If iCloud syncing or backup is enabled, deletions may also sync across your devices depending on your iCloud settings.
 
-The App uses the following third-party service providers to provide core functionality:
-
-• Apple iCloud, if you enable iCloud backup or syncing, to store and sync your app history across your devices
-• RevenueCat, to process and manage in-app purchases, subscriptions, and entitlement status
-
-These providers process data according to their own terms, policies, and agreements with us.
-
-If additional services are added in the future, this policy will be updated before those services are implemented.
-
-Data retention and deletion
-
-Your app data remains stored until you delete it.
-
-You may delete app history or other stored data within the App, where available, or by removing the App from your device. If iCloud backup or syncing is enabled, deletions may sync across your devices depending on your iCloud settings.
-
-Subscription-related records processed through RevenueCat may be retained by RevenueCat for operational, legal, accounting, fraud prevention, or compliance purposes according to its own policies and obligations.
-
-Apple may also retain certain information according to its own policies.
+RevenueCat, Apple, and Google may retain certain information as required for operational, legal, accounting, security, fraud prevention, or compliance purposes under their own policies.
 
 Security
 
-Forkcast relies on Apple platform security features and iCloud infrastructure to store and sync your information. Forkcast also relies on RevenueCat to securely process subscription-related information.
+Feastmode relies on Apple platform security, on-device storage protections, and iCloud infrastructure where enabled. Feastmode also relies on Google and RevenueCat for the limited services they provide.
 
-While no system can guarantee absolute security, we rely on these service providers’ security measures and platform architecture to help protect information used by the App.
+No method of storage or transmission is completely secure, but reasonable reliance is placed on these platform and service-provider protections to support the security of information used by the App.
 
-Children’s privacy
+Children’s Privacy
 
-Forkcast is not intended for children under the age of 13, and we do not knowingly collect personal information from children.
+Feastmode is not directed to children under 13, and we do not knowingly collect personal information from children under 13.
 
-Changes to this policy
+Changes to This Privacy Policy
 
-This Privacy Policy may be updated from time to time. If changes are made, the effective date at the top of this document will be updated.
+This Privacy Policy may be updated from time to time. If changes are made, the Effective Date at the top of this policy will be updated.
 
 Contact
 
-If you have questions about this Privacy Policy, please contact:
+If you have any questions about this Privacy Policy, contact:
 
-jsteinmetz096@gmail.com
+John Steinmetz
+Email: jsteinmetz096@gmail.com
